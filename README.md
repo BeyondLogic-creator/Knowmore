@@ -1,32 +1,26 @@
-This is a website I mainly made for practice and improving my skills.This is a website in which you can access various interesting and fascinating stories.One important
-note: i have taken ai help for images used throughout this project.
+# Know-More 
 
-So far, I have made the following pages:
-1. Home(Landing) Page
+This is a website I made for practice and to improve my skills. In this website you can access various interesting and fascinating stories. One important
+note: I have taken AI help for images used throughout this project.
+
 <img width="1901" height="907" alt="Home_page" src="https://github.com/user-attachments/assets/34ec0335-c08b-4483-8413-c66637211271" />
 
-2. About Page
+I have made seven pages you can check them in the [Pages]() directory.
 
-3. Stories page
+The purpose of this website is basically providing a place where you will find stories and educational content to boost your knowledge.
 
-4. Resources page
+It has different pages so the navigation becomes easy and do not mess up.
 
-5. Get started page
+I still haven't learnt JS and any backend yet. So the website isn't interactive yet but. 
+As I will learn JS and backend in future I make the website interactive and publish it as well developed tool.
 
-6. a sign up page
-
-7. And finally an Error page
+The website doesn't contain any real stories or content yet because, this is a practice site to improve my CSS skills.
 
 
-As I mentioned above this website is mainly for practice and to be more precise, my css skills that's why, The website doesn't make much sense in iteself,
-However, If mixed with proper JS and backend and databases it can be a very good and informative website. 
+## Images 
 
-Unfortunately, I still haven't learnt JS and any backend So I can't add any interactivity yet but
-in future I will learn JS and backend and make this website interactive and maybe publish it as well.
+<img width="1706" height="760" alt="Screenshot 2026-12-25 163007" src="https://github.com/user-attachments/assets/0b0bc273-a0ac-4f13-907a-dc61aae6d17b" />
 
-As I said this website is for improving my css skills so I haven't added any real stories yet
-but if I complete the site in Future I will add multiple stories.
+<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/c20152c3-6c2e-488d-9cd1-59845360465a" />
 
-The pages i didn't made in this site are all linked to an error page for now.
-For now, You can call it simply just a UI and since I am still learning and a rookie it might have many mistakes as well.
 
