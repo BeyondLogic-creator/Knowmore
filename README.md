@@ -24,3 +24,11 @@ The website doesn't contain any real stories or content yet because, this is a p
 <img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/c20152c3-6c2e-488d-9cd1-59845360465a" />
 
 
+## AI Declaration
+
+AI tools were used for the following purposes in this project:
+
+- **Image Generation:** AI was used to generate visual assets and images used throughout the website's pages.
+
+**No AI-generated code was used.** The HTML, CSS, page layouts, styling, and website structure were created by me.
+
