@@ -1,19 +1,13 @@
-<img width="1800" height="731" alt="Resources_page" src="https://github.com/user-attachments/assets/c74177d5-8e90-419f-afd7-df0667c00983" />
+<img width="1897" height="907" alt="Home_Page" src="https://github.com/user-attachments/assets/b644c816-8763-4977-aea1-a2a354fca703" />
 
+<img width="1900" height="912" alt="About_page" src="https://github.com/user-attachments/assets/14ae759c-3825-441c-bb93-2580afd96e19" />
 
-<img width="1901" height="907" alt="Home_page" src="https://github.com/user-attachments/assets/c60aba07-b968-4356-bd54-e95bdc6b98ce" />
+<img width="1900" height="912" alt="Stories_page" src="https://github.com/user-attachments/assets/ed3798a8-5d87-4846-a973-888f5b375da0" />
 
+<img width="1897" height="912" alt="Resources_page" src="https://github.com/user-attachments/assets/6df11df0-5500-473d-9711-4ad73e9ce1c4" />
 
-<img width="1897" height="911" alt="Get_Started_page" src="https://github.com/user-attachments/assets/fc03e116-fd5e-4c48-b7d9-ec36c9f2208c" />
+<img width="1893" height="907" alt="Get_Strated_Page" src="https://github.com/user-attachments/assets/c801bd1f-4b34-469f-a965-abdb7b428390" />
 
+<img width="1917" height="907" alt="Sign_Up_Page" src="https://github.com/user-attachments/assets/394eb9c7-f787-4417-8b0c-57aa36e5253a" />
 
-<img width="1917" height="907" alt="Error_page" src="https://github.com/user-attachments/assets/944d373a-2749-4431-87cf-46903f7f5a5d" />
-
-
-<img width="1895" height="907" alt="About_page" src="https://github.com/user-attachments/assets/89824c14-77f2-48c6-ae18-7304c8c2fcbf" />
-
-
-<img width="1892" height="907" alt="Stories_Page" src="https://github.com/user-attachments/assets/e931531e-5fe4-41d4-b8bc-2ec220f706ff" />
-
-
-<img width="1902" height="902" alt="Sign_Up_page" src="https://github.com/user-attachments/assets/0d0a7c83-6b28-4dbc-bba0-1501ea9dca6a" />
+<img width="1917" height="910" alt="Error_page" src="https://github.com/user-attachments/assets/34e08f3d-465e-4741-8265-1575db5677c5" />
