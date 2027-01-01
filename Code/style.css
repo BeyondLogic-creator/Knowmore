@@ -1,9 +1,19 @@
+:root {
+    --bg-color: #0F0B16;
+    --bg-gradient: linear-gradient(90deg, #0F0B16 0%, #15121B 55%, #21182F 100%);
+    --text-color: #FFFFFF;
+    --secondary-color: #A9A1B5;
+    --accent-color: #A78BFA;
+    --footer-gradient: linear-gradient(
+    90deg,
+    #21182F 0%,
+    #191322 55%,
+    #0F0B16 100%
+);
+}
 /*Navbar*/
 .home-body{
-    background-image: url(./images/Home_BG.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+    background: var(--bg-gradient);
     margin: 0;
 }
 .nav-start h2{
@@ -122,10 +132,7 @@ body{
 
 
 .about-body{
-    background-image: url(./images/About_BG.jpg);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+    background: var(--bg-gradient);
     margin: 0;
 }
 .about-container{
@@ -160,10 +167,7 @@ body{
 
 
 .stories-body{
-    background-image: url(./images/Stories_BG.jpg);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+    background: var(--bg-gradient);
     margin: 0;
 }
 
@@ -239,10 +243,7 @@ body{
 
 
 .resources-body{
-    background-image: url(./images/Resources_page_BG.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
+    background: var(--bg-gradient);
     margin: 0;
 }
 .resources-main-container{
@@ -338,10 +339,7 @@ body{
 }
 .get-started-body{
     margin: 0;
-    background-image: url(./images/Get_Started_BG.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+    background: var(--bg-gradient);
 }
 .get-started-main-container{
     margin-left: 60px;
@@ -376,10 +374,7 @@ body{
     font-weight: 600;
 }
 .sign-up-body{
-    background-image: url(./images/Sign_up_BG.jpg);
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
+    background: var(--bg-gradient);
     margin: 0;
 }
 .sign-up-main-container{
@@ -469,7 +464,7 @@ footer{
     display: flex;
     align-items: center;
     justify-content: space-around;
-    background-color: black;
+    background: var(--footer-gradient);
     margin-top: 50px;
 }
 .footer-start{
