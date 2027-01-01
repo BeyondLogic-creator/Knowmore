@@ -4,13 +4,13 @@ This is a website I made for practice and to improve my skills. In this website 
 
 <img width="1901" height="907" alt="Home_page" src="https://github.com/user-attachments/assets/34ec0335-c08b-4483-8413-c66637211271" />
 
-I have made seven pages you can check them in the [Pages]() directory.
+I have made seven pages you can check them in the [Pages](Pages.md).
 
 The purpose of this website is basically providing a place where you will find stories and educational content to boost your knowledge.
 
-It has different pages so the navigation becomes easy and do not mess up.
+The website has separate pages to make navigation simple and organized.
 
-I still haven't learnt JS and any backend yet. So the website isn't interactive yet but. 
+I haven't learned JavaScript or backend development yet, so the website is not interactive at the moment.
 As I will learn JS and backend in future I make the website interactive and publish it as well developed tool.
 
 The website doesn't contain any real stories or content yet because, this is a practice site to improve my CSS skills.
