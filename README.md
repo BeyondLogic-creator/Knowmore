@@ -2,7 +2,7 @@
 
 This is a website I made for practice and to improve my skills. In this website you can access various interesting and fascinating stories.
 
-<img width="1901" height="907" alt="Home_page" src="https://github.com/user-attachments/assets/34ec0335-c08b-4483-8413-c66637211271" />
+<img width="1897" height="907" alt="Home_Page" src="https://github.com/user-attachments/assets/36be629d-fd7d-4b39-a542-a237d6d4f893" />
 
 I have made seven pages you can check them in the [Pages](Pages.md).
 
@@ -18,6 +18,6 @@ The website doesn't contain any real stories or content yet because, this is a p
 
 ## Images 
 
-<img width="1706" height="760" alt="Screenshot 2026-12-25 163007" src="https://github.com/user-attachments/assets/0b0bc273-a0ac-4f13-907a-dc61aae6d17b" />
+<img width="1893" height="907" alt="Get_Strated_Page" src="https://github.com/user-attachments/assets/b3a42644-6c31-4925-978a-5e6204f081ce" />
 
-<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/c20152c3-6c2e-488d-9cd1-59845360465a" />
+<img width="1900" height="912" alt="Stories_page" src="https://github.com/user-attachments/assets/f6a17fbb-79de-4de9-b7c0-092f31349f04" />
